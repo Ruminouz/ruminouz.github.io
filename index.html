@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#202329" />
+    <meta name="description" content="Michael Jr. E. Mallari is a game designer and aspiring associate producer focused on level design, Unity UX/UI implementation, and game production." />
+    <meta name="author" content="Michael Jr. E. Mallari" />
+    <title>Michael Jr. E. Mallari — Game Designer | Aspiring Associate Producer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Luminous, home">luminous<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Game Designer <span aria-hidden="true">|</span> Aspiring Associate Producer</p>
+          <h1 id="hero-title"><span class="hero-greeting">Hello, I’m</span><span class="hero-name">Michael Jr.<br />E. Mallari.</span></h1>
+          <p class="hero-intro">I design game levels and implement UX/UI in Unity, with hands-on experience in project coordination, sprint planning, and team task organization.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore Projects <span aria-hidden="true">↓</span></a>
+            <div class="resume-contact-actions">
+              <a class="button button-outline" href="Personal/RESUME.pdf" download>Download Resume <span aria-hidden="true">↗</span></a>
+              <a class="button button-outline contact-button" href="https://linktr.ee/macirallam" target="_blank" rel="noopener noreferrer">Contact Me <svg aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M2 3.5h12v9H2zM2.5 4l5.5 4.5L13.5 4" /></svg></a>
+            </div>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="Personal/ME.png" alt="Portrait of Michael Jr. E. Mallari" width="600" height="600" fetchpriority="high" />
+        </figure>
+      </section>
+
+      <section class="projects section-wrap section-pad" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">A selection of work <span class="eyebrow-line"></span></p><h2 id="projects-title">Selected projects<span class="accent">.</span></h2></div>
+          <p class="section-aside">Three featured games, with more in development.<br />Explore each project and my contributions.</p>
+        </div>
+
+        <article class="project project-tahanan" aria-labelledby="tahanan-title">
+          <div class="project-visual">
+            <img src="Tahanan/MENU.png" alt="TAHANAN title menu artwork showing the family home and Play, Settings, and Quit options" loading="lazy" />
+            <span class="visual-index">PROJECT 01 <i>·</i> MENU ARTWORK</span>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span>Game design / Level design</span><span>01 — 04</span></div>
+            <h3 id="tahanan-title">Tahanan</h3>
+            <span class="project-highlight">Presented at PGDX 2026</span>
+            <p class="project-teaser">TAHANAN is my most recent game project, a 2D educational simulation game focused on household chores, time management, and family collaboration. The project was presented at PGDX 2026 (Philippines Game Development Expo).</p>
+            <div class="tag-list" aria-label="Focus areas"><span>Game design</span><span>Time management</span><span>Family collaboration</span></div>
+            <a class="project-case-link" href="tahanan.html">View full case study <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project project-sitanite" aria-labelledby="sitanite-title">
+          <div class="project-visual">
+            <img src="Sitanite/Artwork.png" alt="Sitanite: A World Below title artwork over illustrated adventurers and a Play, Option, Quit menu" loading="lazy" />
+            <span class="visual-index">PROJECT 02 <i>·</i> GAME ARTWORK</span>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span>Level design / Game progression</span><span>02 — 04</span></div>
+            <h3 id="sitanite-title">Sitanite: <span>A World Below</span></h3>
+            <p class="project-teaser">Descend into a dangerous dungeon where every run is a new attempt. Survive each level, gather equipment and items, and push forward until you defeat the boss. Death means starting over.</p>
+            <div class="tag-list" aria-label="Focus areas"><span>Level design</span><span>Game progression</span><span>Drop-rate balancing</span></div>
+            <details class="case-study">
+              <summary><span>Explore project</span><span class="summary-icon" aria-hidden="true">+</span></summary>
+              <div class="sitanite-content">
+                <p class="sitanite-description">Sitanite is a roguelike dungeon game about pushing deeper toward a final boss. Survive a level to continue the run; die and the run resets. Random equipment, item, and potion drops add uncertainty to each attempt.</p>
+                <div class="sitanite-meta" aria-label="Project details">
+                  <div><span>Genre</span><strong>Roguelike / Dungeon game</strong></div>
+                  <div><span>Main focus</span><strong>Level design</strong></div>
+                  <div><span>Gameplay</span><strong>Permadeath · Dungeon progression</strong></div>
+                  <div><span>Project type</span><strong>Game development project</strong></div>
+                </div>
+                <section class="sitanite-contributions" aria-labelledby="sitanite-contributions-title">
+                  <h4 id="sitanite-contributions-title">My contributions</h4>
+                  <p class="sitanite-role-intro">My primary role was Level Designer. I designed and worked on my own level, and contributed to visualizing the wider world and progression.</p>
+                  <div class="sitanite-contribution-grid">
+                    <article class="sitanite-contribution is-primary"><span>PRIMARY</span><h5>Level design</h5><p>Designed and worked on my own level; helped visualize dungeon environments and how levels are structured and presented.</p></article>
+                    <article class="sitanite-contribution is-primary"><span>PRIMARY</span><h5>Game progression</h5><p>Helped plan progression between dungeon levels and shape the player's journey toward the final boss.</p></article>
+                    <article class="sitanite-contribution"><span>CONTRIBUTION</span><h5>Dungeon visualization</h5><p>Contributed to visualizing the overall game world and its environments.</p></article>
+                    <article class="sitanite-contribution"><span>CONTRIBUTION</span><h5>Drop-rate balancing</h5><p>Considered randomized equipment, item, and potion drop probabilities and their effect on challenge and reward. No percentages or formulas are claimed here.</p></article>
+                    <article class="sitanite-contribution"><span>CONTRIBUTION</span><h5>Main-menu layout planning</h5><p>Helped visualize and plan the main-menu layout and the game's presentation.</p></article>
+                  </div>
+                  <p class="sitanite-attribution">These are my individual contributions within a team project; I am not claiming authorship of every level, the full game's design, or its development.</p>
+                </section>
+                <section class="sitanite-gameplay" aria-labelledby="sitanite-gameplay-title">
+                  <h4 id="sitanite-gameplay-title">Gameplay &amp; progression</h4>
+                  <div class="sitanite-run-flow" aria-label="Run progression: enter a dungeon level, survive and gather randomized drops, continue toward the boss, or restart the run after death">
+                    <div><span>01</span><strong>Enter a level</strong></div><i aria-hidden="true">→</i>
+                    <div><span>02</span><strong>Survive &amp; explore</strong></div><i aria-hidden="true">→</i>
+                    <div><span>03</span><strong>Continue toward boss</strong></div>
+                    <p><span>Death</span> resets the run to its beginning.</p>
+                  </div>
+                  <p class="sitanite-drop-note"><strong>Random drops:</strong> equipment, items, and potions can appear as players progress. Drop chances and item availability are balance levers: they affect what resources a run offers without guaranteeing the same loadout each attempt.</p>
+                </section>
+                <section class="sitanite-gallery" aria-labelledby="sitanite-gallery-title">
+                  <div class="sitanite-gallery-heading"><h4 id="sitanite-gallery-title">Screens &amp; design studies</h4><span>Original project assets</span></div>
+                  <div class="sitanite-gallery-grid">
+                    <figure><a href="Sitanite/Game1.png" target="_blank" rel="noopener noreferrer"><img src="Sitanite/Game1.png" alt="Level editor view with a small terrain layout inside scene and camera boundaries" loading="lazy" decoding="async" /></a><figcaption><strong>Level editor view</strong>Terrain layout with scene and camera bounds.</figcaption></figure>
+                    <figure><a href="Sitanite/Game2.png" target="_blank" rel="noopener noreferrer"><img src="Sitanite/Game2.png" alt="Sitanite title menu with Play, Story, Option, and Quit choices" loading="lazy" decoding="async" /></a><figcaption><strong>Title menu</strong>Play, Story, Option, and Quit on the dungeon backdrop.</figcaption></figure>
+                    <figure><a href="Sitanite/Game4.png" target="_blank" rel="noopener noreferrer"><img src="Sitanite/Game4.png" alt="Character creation screen with appearance choices, class icons, and character preview" loading="lazy" decoding="async" /></a><figcaption><strong>Character creation</strong>Appearance choices, class icons, and character preview.</figcaption></figure>
+                    <figure><a href="Sitanite/Game5.png" target="_blank" rel="noopener noreferrer"><img src="Sitanite/Game5.png" alt="Floor 1 dungeon gameplay view with player HUD, character, and visible path through a dark room" loading="lazy" decoding="async" /></a><figcaption><strong>Floor 1 · dungeon view</strong>Player HUD and character in a dark dungeon space.</figcaption></figure>
+                    <figure><a href="Sitanite/Game6.png" target="_blank" rel="noopener noreferrer"><img src="Sitanite/Game6.png" alt="Floor 1 dungeon scene with HUD, the player character, other figures, and objects on the floor" loading="lazy" decoding="async" /></a><figcaption><strong>Floor 1 · encounter space</strong>Characters, floor objects, and HUD in a dungeon room.</figcaption></figure>
+                    <figure><a href="Sitanite/Game7.png" target="_blank" rel="noopener noreferrer"><img src="Sitanite/Game7.png" alt="Attributes and traits screen alongside detailed player stats" loading="lazy" decoding="async" /></a><figcaption><strong>Attributes &amp; traits</strong>Character attributes and player stats interface.</figcaption></figure>
+                    <figure><a href="Sitanite/Game8.png" target="_blank" rel="noopener noreferrer"><img src="Sitanite/Game8.png" alt="Floor 1 dungeon gameplay screenshot with player HUD and several figures and objects" loading="lazy" decoding="async" /></a><figcaption><strong>Floor 1 · gameplay</strong>Dungeon environment with character HUD and figures.</figcaption></figure>
+                    <figure><a href="Sitanite/Layout1.png" target="_blank" rel="noopener noreferrer"><img src="Sitanite/Layout1.png" alt="Game-flow diagram connecting main menu, character customization, hallway, tutorial, and level rooms" loading="lazy" decoding="async" /></a><figcaption><strong>Game-flow sketch</strong>Menu and character setup leading into tutorial and level-room progression.</figcaption></figure>
+                    <figure><a href="Sitanite/Layout2.png" target="_blank" rel="noopener noreferrer"><img src="Sitanite/Layout2.png" alt="Hand-drawn environment concept with a marked spawn, exit, and paths between areas" loading="lazy" decoding="async" /></a><figcaption><strong>Environment concept</strong>Hand-drawn areas and route notes between spawn and exit.</figcaption></figure>
+                    <figure><a href="Sitanite/Layout3.png" target="_blank" rel="noopener noreferrer"><img src="Sitanite/Layout3.png" alt="Early main-menu wireframe with title, menu options, and surrounding scene composition" loading="lazy" decoding="async" /></a><figcaption><strong>Main-menu study</strong>Title, menu options, and scene composition.</figcaption></figure>
+                    <figure><a href="Sitanite/Layout4.png" target="_blank" rel="noopener noreferrer"><img src="Sitanite/Layout4.png" alt="Hand-drawn main-menu scene concept with title, cloud, characters, and menu placement" loading="lazy" decoding="async" /></a><figcaption><strong>Menu environment concept</strong>Scene, character, cloud, and title placement notes.</figcaption></figure>
+                    <figure><a href="Sitanite/Layout5.png" target="_blank" rel="noopener noreferrer"><img src="Sitanite/Layout5.png" alt="Main-menu layout sketch with title and options alongside a dungeon illustration" loading="lazy" decoding="async" /></a><figcaption><strong>Menu layout study</strong>Title and options positioned alongside a dungeon scene.</figcaption></figure>
+                  </div>
+                </section>
+                <div class="sitanite-build-wrap">
+                  <a class="button button-primary sitanite-build" href="https://first-dungeon-studio.itch.io/sitanite-a-world-below" target="_blank" rel="noopener noreferrer">PLAY / DOWNLOAD BUILD <span aria-hidden="true">↗</span></a>
+                  <p>External itch.io build link · opens in a new tab.</p>
+                </div>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="project project-school" aria-labelledby="school-undead-title">
+          <div class="project-visual">
+            <img src="SchooloftheUndead/ARTWORK.png" alt="School of the Undead title artwork" loading="lazy" decoding="async" />
+            <span class="visual-index">PROJECT 03 <i>·</i> KEY ART</span>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span>Project management / Level design</span><span>03 — 04</span></div>
+            <h3 id="school-undead-title">School of the Undead</h3>
+            <p class="project-teaser">A survival game where the player starts outside a school and must make their way up to the rooftop to escape the incoming zombie hordes.</p>
+            <div class="tag-list" aria-label="My contributions"><span>Project Manager</span><span>Level Designer</span><span>Programmer</span><span>UX/UI Implementer</span></div>
+            <details class="case-study">
+              <summary><span>Explore project</span><span class="summary-icon" aria-hidden="true">+</span></summary>
+              <div class="case-grid">
+                <div class="case-item"><h4>Game overview</h4><p>The player begins outside the school and navigates through the school environment, progressing upward toward the rooftop while escaping zombie hordes.</p></div>
+                <div class="case-item"><h4>My contributions</h4><p>Project Manager, Level Designer, Programmer, and UX/UI Implementer.</p></div>
+                <div class="case-item"><h4>Responsibilities</h4><p>Designed the game's levels and player progression; programmed gameplay features and mechanics; implemented the user interface and related interactions; managed the project and coordinated development tasks.</p></div>
+                <section class="school-gallery" aria-labelledby="school-gallery-title">
+                  <h4 id="school-gallery-title">Project gallery</h4>
+                  <div class="school-gallery-grid">
+                    <figure class="school-gallery-card is-wide"><a href="SchooloftheUndead/GAME2.png" target="_blank" rel="noopener noreferrer"><img src="SchooloftheUndead/GAME2.png" alt="Illustrated school exterior with a Gordon College sign" loading="lazy" decoding="async" /></a><figcaption>School exterior</figcaption></figure>
+                    <figure class="school-gallery-card"><a href="SchooloftheUndead/GAME3.png" target="_blank" rel="noopener noreferrer"><img src="SchooloftheUndead/GAME3.png" alt="Character and interior scene from School of the Undead" loading="lazy" decoding="async" /></a><figcaption>Character and interior scene</figcaption></figure>
+                    <figure class="school-gallery-card"><a href="SchooloftheUndead/GAME4.png" target="_blank" rel="noopener noreferrer"><img src="SchooloftheUndead/GAME4.png" alt="Wide school environment view with visible layout guides" loading="lazy" decoding="async" /></a><figcaption>Wide school environment view</figcaption></figure>
+                    <figure class="school-gallery-card is-wide"><a href="SchooloftheUndead/GAME1.png" target="_blank" rel="noopener noreferrer"><img src="SchooloftheUndead/GAME1.png" alt="Wide environment composition showing several illustrated school areas" loading="lazy" decoding="async" /></a><figcaption>School environment overview</figcaption></figure>
+                  </div>
+                </section>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="project project-coming-soon" aria-labelledby="coming-soon-title">
+          <div class="project-visual project-coming-visual" aria-hidden="true">
+            <span class="visual-index">PROJECT 04 <i>·</i> MORE TO COME</span>
+            <span class="coming-soon-mark">MORE TO COME</span>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span>In development</span><span>04 — 04</span></div>
+            <h3 id="coming-soon-title">More Coming Soon</h3>
+            <p class="project-teaser">More projects and experiences are currently in development.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="experience section-wrap section-pad" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">Selected experience <span class="eyebrow-line"></span></p><h2 id="experience-title">Experience &amp; leadership<span class="accent">.</span></h2></div>
+          <p class="section-aside">Game production, level design,<br />and practical UX/UI implementation.</p>
+        </div>
+        <div class="experience-primary">
+          <div class="experience-primary-heading">
+            <div>
+              <span class="experience-label">Primary experience</span>
+              <h3>Kindled Devs</h3>
+              <p class="experience-role">Project Manager, Level Designer &amp; UX/UI Implementer</p>
+            </div>
+            <span class="experience-focus">Game production · Level design · Unity UX/UI</span>
+          </div>
+          <div class="experience-summary">
+            <p>Managed project coordination, sprint planning, task organization, and team coordination; designed levels and implemented UX/UI in Unity.</p>
+            <p>Contributed to TAHANAN’s development as a team capstone project; it was showcased at PGDX 2026 (Philippines Game Development Expo).</p>
+          </div>
+        </div>
+        <div class="experience-secondary" aria-label="Additional experience">
+          <article class="experience-secondary-row">
+            <h3>Freelance Web3 Game Service Provider</h3>
+            <p class="experience-secondary-role">Self-Employed</p>
+            <p class="experience-secondary-description">Provided paid progression and account management services in Web3-based games, focusing on client task management, efficiency, account security, and timely delivery.</p>
+          </article>
+          <article class="experience-secondary-row">
+            <h3>Freelance Computer Technician</h3>
+            <p class="experience-secondary-role">Self-Employed</p>
+            <p class="experience-secondary-description">Handled computer repair, hardware assembly, system maintenance and cleaning, troubleshooting, and software installation.</p>
+          </article>
+        </div>
+        <p class="experience-note">A curated selection; my resume contains my complete work history and qualifications. <a class="text-link" href="Personal/RESUME.pdf" download>Download Resume (PDF) <span aria-hidden="true">↗</span></a></p>
+      </section>
+
+      <section class="skills section-pad" aria-labelledby="skills-title">
+        <div class="section-wrap skills-inner">
+          <div class="skills-heading"><p class="eyebrow">Production workflow <span class="eyebrow-line"></span></p><h2 id="skills-title">Tools &amp; technologies<span class="accent">.</span></h2><p>Software and tools I use for game development and production.</p></div>
+          <div class="tools-grid">
+            <article class="tool-category">
+              <span class="tool-index">01</span>
+              <h3>Game Engine</h3>
+              <ul class="tool-list"><li>Unity 6</li></ul>
+            </article>
+            <article class="tool-category">
+              <span class="tool-index">02</span>
+              <h3>Level Editor</h3>
+              <ul class="tool-list"><li>Unity 6</li></ul>
+            </article>
+            <article class="tool-category">
+              <span class="tool-index">03</span>
+              <h3>Planning &amp; Collaboration Tools</h3>
+              <ul class="tool-list"><li>Trello</li><li>Excalidraw</li><li>ClickUp</li><li>Discord</li></ul>
+            </article>
+            <article class="tool-category">
+              <span class="tool-index">04</span>
+              <h3>Source Control</h3>
+              <ul class="tool-list"><li>GitHub Desktop</li></ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-wrap section-pad" id="about" aria-labelledby="about-title">
+        <div class="about-mark" aria-hidden="true"><span>L</span><i>—</i></div>
+        <div class="about-copy"><p class="eyebrow">Professional profile <span class="eyebrow-line"></span></p><h2 id="about-title">Designing games.<br />Supporting <em>teams.</em></h2><p>I’m Michael Jr. E. Mallari, a game designer focused on level design, Unity UX/UI implementation, and collaborative game production. As an aspiring Associate Producer, I bring a hands-on design perspective to planning, task organization, and team coordination.</p><a class="text-link" href="Personal/RESUME.pdf" download>Download Resume (PDF) <span aria-hidden="true">↗</span></a></div>
+      </section>
+
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+        <div class="section-wrap contact-inner">
+          <p class="eyebrow">Have a good one in mind? <span class="eyebrow-line"></span></p>
+          <h2 id="contact-title">Let’s make<br /><em>something matter.</em></h2>
+          <p>For game design, production, and collaboration opportunities.</p>
+          <div class="resume-contact-actions">
+            <a class="button button-outline" href="Personal/RESUME.pdf" download>Download Resume <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline contact-button" href="https://linktr.ee/macirallam" target="_blank" rel="noopener noreferrer">Contact Me <svg aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M2 3.5h12v9H2zM2.5 4l5.5 4.5L13.5 4" /></svg></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap"><a class="wordmark" href="#home">luminous<span>.</span></a><span>Michael Jr. E. Mallari · Game Designer | Aspiring Associate Producer</span><a class="back-top" href="#home">Back to top ↑</a><span class="copyright">© <span id="current-year">2026</span> Luminous</span></footer>
+  </body>
+</html>

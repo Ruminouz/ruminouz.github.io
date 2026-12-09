@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#202329" />
+    <meta name="description" content="TAHANAN is a top-down 2D household simulation about chores, time management, and family collaboration." />
+    <title>TAHANAN — Luminous Case Study</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="case-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="index.html#home" aria-label="Luminous, home">luminous<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html#projects">Projects</a>
+        <a href="#case-overview">Overview</a>
+        <a href="#gameplay">Systems</a>
+        <a href="#progression">Progression</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#pgdx">PGDX 2026</a>
+        <a class="nav-contact" href="index.html#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="case-hero case-wrap" aria-labelledby="case-title">
+        <a class="case-back" href="index.html#projects"><span aria-hidden="true">←</span> Back to selected projects</a>
+        <div class="case-hero-grid">
+          <div class="case-hero-copy">
+            <p class="eyebrow">Game design <span class="eyebrow-line"></span> Level design</p>
+            <h1 id="case-title">TAHANAN<span class="accent">.</span></h1>
+            <p class="case-subtitle">A skill-building 2D simulation about household chores, time management, and family collaboration.</p>
+            <p class="case-subtitle">One week at home with Bunso, Ate, and Kuya. Every day asks what to do first, what can wait, and how many chores can be finished before time runs out.</p>
+            <div class="case-role" aria-label="My role"><span>Game Designer</span><span>Project Manager</span></div>
+          </div>
+          <figure class="case-cover">
+            <img src="Tahanan/MENU.png" alt="TAHANAN title screen: pixel-art family home under a bright sky with Play, Settings, and Quit menu buttons" fetchpriority="high" />
+            <figcaption><span>Original game title screen · supplied project asset</span><span>TAHANAN / COVER IMAGE</span></figcaption>
+          </figure>
+        </div>
+        <dl class="case-facts" aria-label="Project details">
+          <div class="case-fact"><dt>Genre</dt><dd>2D simulation <small>· time management · educational</small></dd></div>
+          <div class="case-fact"><dt>Project type</dt><dd>Skill-building game</dd></div>
+          <div class="case-fact"><dt>Perspective</dt><dd>Top-down 2D</dd></div>
+          <div class="case-fact"><dt>Mode</dt><dd>Single-player</dd></div>
+        </dl>
+      </section>
+
+      <section class="play-release" aria-labelledby="play-title">
+        <div class="case-wrap play-release-inner">
+          <div class="play-copy">
+            <p class="eyebrow">Play / download <span class="eyebrow-line"></span></p>
+            <h2 id="play-title">Visit TAHANAN<br />on itch.io.</h2>
+            <p>The current public release is a 61 MB Windows download. The itch.io page does not list a browser-playable build, so the game must be downloaded to play.</p>
+            <a class="button button-primary" href="https://kindleddevs.itch.io/tahanan" target="_blank" rel="noopener noreferrer">Open TAHANAN on itch.io <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="itch-widget">
+            <iframe title="TAHANAN by Kindled Devs on itch.io" src="https://itch.io/embed/5326579?dark=true" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"><a href="https://kindleddevs.itch.io/tahanan">TAHANAN by Kindled Devs</a></iframe>
+            <a class="itch-fallback" href="https://kindleddevs.itch.io/tahanan" target="_blank" rel="noopener noreferrer">Open the TAHANAN release page <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="case-overview" aria-labelledby="overview-title">
+        <div class="case-wrap">
+          <header class="case-section-heading"><span class="case-section-number">01</span><div><p class="eyebrow">Project overview <span class="eyebrow-line"></span></p><h2 id="overview-title">One week. One household.<br />A lot to keep up with.</h2></div></header>
+          <div class="overview-grid">
+            <div class="overview-copy">
+              <h3>The premise</h3>
+              <p>Bunso wakes on Monday to find Nanay and Tatay have already left for a one-week vacation. Ate and Kuya are at home with Bunso, who begins the week unprepared for the growing list of household responsibilities. Chores pile up; the player learns to manage time and make better decisions as the week unfolds.</p>
+              <p>TAHANAN frames everyday work as a playable routine. Dishes, floors, dust, outdoor tasks, and later laundry become active chores rather than a passive checklist.</p>
+            </div>
+            <aside class="goal-panel"><p class="goal-label">Core design goal</p><p>Complete more chores than you miss so Nanay and Tatay come home proud of the house and your effort.</p></aside>
+          </div>
+          <p class="overview-footnote">Designed as a skill-building experience for ages 8–16, with family audiences as a secondary audience. The learning goals are time management, responsibility, and task completion.</p>
+        </div>
+      </section>
+
+      <section class="case-section" id="my-role" aria-labelledby="role-title">
+        <div class="case-wrap">
+          <header class="case-section-heading"><span class="case-section-number">02</span><div><p class="eyebrow">My role &amp; contributions <span class="eyebrow-line"></span></p><h2 id="role-title">Design the loop.<br />Coordinate the work.</h2></div></header>
+          <p class="role-intro">My contribution focus is game design and project management, connecting the weekly play structure to readable spaces, chore systems, and coordinated planning.</p>
+          <div class="role-grid">
+            <article class="role-card"><span>01 / DESIGN</span><h3>Game design</h3><p>Shape the player goal around balancing completed and missed household chores.</p></article>
+            <article class="role-card"><span>02 / SPACE</span><h3>Level design</h3><p>Plan player orientation across interior and outdoor viewing areas in one continuous environment.</p></article>
+            <article class="role-card"><span>03 / PRODUCTION</span><h3>Project management</h3><p>Organize design scope and keep responsibilities, priorities, and milestones legible to a team.</p></article>
+            <article class="role-card"><span>04 / FLOW</span><h3>Gameplay planning</h3><p>Structure the Monday-to-Sunday introduction of chores and rising task complexity.</p></article>
+            <article class="role-card"><span>05 / SYSTEMS</span><h3>Game systems design</h3><p>Connect daily time, chore completion, missed tasks, Family Harmony, points, and power-ups.</p></article>
+            <article class="role-card"><span>06 / PEOPLE</span><h3>Team coordination</h3><p>Coordinate design decisions and shared understanding across the project's contributors.</p></article>
+          </div>
+          <p class="scope-note"><strong>Attribution:</strong> These are my stated contribution areas. I do not claim sole authorship of the design document, artwork, programming, or unverified production outcomes.</p>
+        </div>
+      </section>
+
+      <section class="case-section systems-section" id="gameplay" aria-labelledby="systems-title">
+        <div class="case-wrap">
+          <header class="case-section-heading"><span class="case-section-number">03</span><div><p class="eyebrow">Gameplay &amp; core systems <span class="eyebrow-line"></span></p><h2 id="systems-title">Time is the real<br />household budget.</h2></div></header>
+          <p class="case-lede">Every chore draws from the limited daily time bar. Players choose priorities, enter a mini-game to do the task, then weigh today's score and household state against whatever remains on the list.</p>
+          <div class="loop-diagram" role="img" aria-label="Explanatory design schematic: plan daily time, prioritize chores, complete a chore mini-game, earn points and Family Harmony, then prepare for the next day">
+            <div class="loop-step"><span>01</span><h3>Read the day</h3><p>Check the time bar and current chore list.</p></div>
+            <div class="loop-step"><span>02</span><h3>Choose priorities</h3><p>Each chore consumes part of the day.</p></div>
+            <div class="loop-step"><span>03</span><h3>Do the chore</h3><p>Mini-games make household tasks active.</p></div>
+            <div class="loop-step"><span>04</span><h3>Earn &amp; respond</h3><p>Completion, time remaining, misses, and harmony affect the score.</p></div>
+            <div class="loop-step"><span>05</span><h3>Face tomorrow</h3><p>New chores and greater difficulty arrive through the week.</p></div>
+          </div>
+          <p class="diagram-note">Explanatory design schematic based on the documented game systems; not an in-game screenshot or a claim about a specific implementation.</p>
+          <div class="system-grid">
+            <article class="case-panel"><span class="panel-index">TIME &amp; PRIORITY</span><h3>A finite day changes the order of work</h3><p>Every chore uses part of a limited daily time bar. Players must decide what to do first. If a chore is ignored past its allotted time, it becomes missed; the house condition worsens and more work can appear.</p></article>
+            <article class="case-panel"><span class="panel-index">CHORE MINI-GAMES</span><h3>Tasks call for active input</h3><p>Mini-games represent doing the chores rather than skipping them. The documented examples include washing dishes, mopping, sweeping dust, feeding the dog, clearing leaves, taking out trash, washing clothes, and cleaning dog waste.</p></article>
+            <article class="case-panel"><span class="panel-index">FAMILY AI</span><h3>Reactions reinforce responsibility</h3><p>Family members can approach, remind, warn, or help. Their states include Idle, Busy, Helping, and Resting; behavior depends on time, house condition, and player performance. Repeated neglect can draw stricter responses. The AI supports the player without making the main decisions.</p></article>
+            <article class="case-panel"><span class="panel-index">SCORING &amp; REWARDS</span><h3>Completion, efficiency, and harmony</h3><ul><li>Each completed chore earns one point.</li><li>Score considers completed chores, missed chores, and time remaining at day's end.</li><li>Higher Family Harmony adds bonus points; daily and weekly performance are also tracked.</li><li>Power-ups progress from small time-slow boosts on Levels 1–2, to movement speed on Levels 3–4, stronger time freeze on Levels 5–6, and all boosts plus a family-bonding boost on Level 7.</li></ul></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="progression" aria-labelledby="progression-title">
+        <div class="case-wrap">
+          <header class="case-section-heading"><span class="case-section-number">04</span><div><p class="eyebrow">Seven-day progression <span class="eyebrow-line"></span></p><h2 id="progression-title">A week that keeps<br />adding to the list.</h2></div></header>
+          <div class="day-grid">
+            <article class="day-card"><span>MON · LEVEL 1</span><h3>Learn the routine</h3><p>Tutorial chores: wash dishes, mop the floor, and broom the dust.</p><span class="day-difficulty">Tutorial</span></article>
+            <article class="day-card"><span>TUE · LEVEL 2</span><h3>Step outside</h3><p>Feed the dog, clean outdoor leaves, and throw away trash, alongside Monday's chores.</p><span class="day-difficulty">New outdoor chores</span></article>
+            <article class="day-card"><span>WED · LEVEL 3</span><h3>Raise the difficulty</h3><p>Previously introduced chores become more difficult.</p><span class="day-difficulty">Increasing demands</span></article>
+            <article class="day-card"><span>THU · LEVEL 4</span><h3>Change the pattern</h3><p>A special event introduces mixed Day 1 and Day 2 chores at random intervals.</p><span class="day-difficulty">Special event</span></article>
+            <article class="day-card"><span>FRI · LEVEL 5</span><h3>Increase complexity</h3><p>More leftovers in dishwashing; more papers and trash for sweeping; more leaves to clear.</p><span class="day-difficulty">Greater complexity</span></article>
+            <article class="day-card"><span>SAT · LEVEL 6</span><h3>Add new chores</h3><p>Wash clothes and clean dog waste outside, with previous chores returning at random intervals.</p><span class="day-difficulty">New chores + revisits</span></article>
+            <article class="day-card"><span>SUN · LEVEL 7</span><h3>Bring it together</h3><p>All chores return at maximum difficulty.</p><span class="day-difficulty">Maximum difficulty</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="environment" aria-labelledby="environment-title">
+        <div class="case-wrap">
+          <header class="case-section-heading"><span class="case-section-number">05</span><div><p class="eyebrow">Level design &amp; environment <span class="eyebrow-line"></span></p><h2 id="environment-title">One household.<br />Interior to yard.</h2></div></header>
+          <p class="environment-intro">TAHANAN is one continuous house-and-outdoor environment. The camera transitions between viewing areas; these are not separate levels or independently loaded maps. The design challenge is helping players stay oriented as chores and family activity span the home and yard.</p>
+          <div class="environment-zones" aria-label="Documented spaces in the continuous environment, not a map or room-connection diagram">
+            <article class="environment-zone"><span>Interior</span><h3>Inside the home</h3><div class="zone-items"><span>Kitchen</span><span>Living room</span><span>Bedrooms</span><span>Bathroom</span><span>Laundry area</span></div></article>
+            <article class="environment-zone"><span>Exterior</span><h3>Outside the home</h3><div class="zone-items"><span>Garden / yard</span><span>Pathways</span><span>Trees</span><span>Hopscotch area</span><span>Aling Nena’s Store</span></div></article>
+          </div>
+          <p class="environment-caveat"><strong>Evidence boundary:</strong> the screenshots show fragments of the home, yard, hopscotch, and store. They do not establish exact room connections, camera boundaries, or chore positions, so none are drawn as a definitive map here.</p>
+        </div>
+      </section>
+
+      <section class="case-section" aria-labelledby="decisions-title">
+        <div class="case-wrap">
+          <header class="case-section-heading"><span class="case-section-number">06</span><div><p class="eyebrow">Design challenges &amp; decisions <span class="eyebrow-line"></span></p><h2 id="decisions-title">Make the everyday<br />a meaningful choice.</h2></div></header>
+          <div class="design-challenges">
+            <article class="challenge-item"><span>01</span><div><h3>Balance a finite day</h3><p>Every task draws from the same time bar, making prioritization the central daily decision.</p></div></article>
+            <article class="challenge-item"><span>02</span><div><h3>Teach before testing</h3><p>Monday is defined as a tutorial; new chores and harder variants are layered into the week.</p></div></article>
+            <article class="challenge-item"><span>03</span><div><h3>Keep chores active</h3><p>Mini-games translate household work into interaction, while the player remains responsible for choosing and finishing tasks.</p></div></article>
+            <article class="challenge-item"><span>04</span><div><h3>Make consequences legible</h3><p>Missed-task indicators, worsening house condition, and family warnings connect neglect to its effects.</p></div></article>
+            <article class="challenge-item"><span>05</span><div><h3>Reward more than speed</h3><p>The scoring model includes completed chores, missed chores, remaining time, and Family Harmony bonuses.</p></div></article>
+            <article class="challenge-item"><span>06</span><div><h3>Preserve player agency</h3><p>Family AI is reactive assistance, not a replacement for the player's decisions.</p></div></article>
+          </div>
+          <p class="environment-caveat decision-caveat">These are documented design constraints and intended decisions, not claims about production problems, playtest results, or proven solutions.</p>
+        </div>
+      </section>
+
+      <section class="case-section gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="case-wrap">
+          <header class="case-section-heading"><span class="case-section-number">07</span><div><p class="eyebrow">Gameplay gallery <span class="eyebrow-line"></span></p><h2 id="gallery-title">Scenes from the week.</h2></div></header>
+          <div class="game-gallery">
+            <figure class="gallery-card"><a class="gallery-link" href="Tahanan/Game1.png" target="_blank" rel="noopener noreferrer"><img src="Tahanan/Game1.png" alt="Gameplay tutorial message over a house interior, with a chore-list reminder" loading="lazy" decoding="async" /></a><figcaption><span class="gallery-number">01</span><span><strong>Read the day's list</strong>In-game tip asks the player to check the chore list.</span></figcaption></figure>
+            <figure class="gallery-card"><a class="gallery-link" href="Tahanan/Game2.png" target="_blank" rel="noopener noreferrer"><img src="Tahanan/Game2.png" alt="Story dialogue scene showing two siblings playing outside" loading="lazy" decoding="async" /></a><figcaption><span class="gallery-number">02</span><span><strong>Family context</strong>Story dialogue references outdoor play, including marbles and piko.</span></figcaption></figure>
+            <figure class="gallery-card"><a class="gallery-link" href="Tahanan/Game3.png" target="_blank" rel="noopener noreferrer"><img src="Tahanan/Game3.png" alt="Day 1 gameplay HUD showing time bar, daily dishwashing challenge, missed-chore count, and chore list" loading="lazy" decoding="async" /></a><figcaption><span class="gallery-number">03</span><span><strong>Day 1 · household HUD</strong>Daily challenge, chores, and missed count share the play view.</span></figcaption></figure>
+            <figure class="gallery-card"><a class="gallery-link" href="Tahanan/Game4.png" target="_blank" rel="noopener noreferrer"><img src="Tahanan/Game4.png" alt="Sweeping mini-game with a broom, dust, and on-screen movement instructions" loading="lazy" decoding="async" /></a><figcaption><span class="gallery-number">04</span><span><strong>Sweeping mini-game</strong>Move the mouse to clear dust from the floor.</span></figcaption></figure>
+            <figure class="gallery-card"><a class="gallery-link" href="Tahanan/Game5.png" target="_blank" rel="noopener noreferrer"><img src="Tahanan/Game5.png" alt="Dishwashing mini-game showing a sink, dishes, sponge, and step-by-step trash instruction" loading="lazy" decoding="async" /></a><figcaption><span class="gallery-number">05</span><span><strong>Dishwashing mini-game</strong>Kitchen task presented as a guided sequence.</span></figcaption></figure>
+            <figure class="gallery-card"><a class="gallery-link" href="Tahanan/Game6.png" target="_blank" rel="noopener noreferrer"><img src="Tahanan/Game6.png" alt="Day 1 completion screen listing chores completed and a success rate" loading="lazy" decoding="async" /></a><figcaption><span class="gallery-number">06</span><span><strong>Daily results</strong>Completed chores and the day's success rate are shown together.</span></figcaption></figure>
+            <figure class="gallery-card"><a class="gallery-link" href="Tahanan/Game7.png" target="_blank" rel="noopener noreferrer"><img src="Tahanan/Game7.png" alt="Aling Nena's Store exterior with a prompt to buy or upgrade equipment and furniture using coins" loading="lazy" decoding="async" /></a><figcaption><span class="gallery-number">07</span><span><strong>Visit Aling Nena’s Store</strong>Store prompt introduces coin-based equipment and furniture.</span></figcaption></figure>
+            <figure class="gallery-card"><a class="gallery-link" href="Tahanan/Game8.png" target="_blank" rel="noopener noreferrer"><img src="Tahanan/Game8.png" alt="Shop interface with upgrades, time and speed boosts, and home-furniture items" loading="lazy" decoding="async" /></a><figcaption><span class="gallery-number">08</span><span><strong>Shop &amp; upgrades</strong>Boosts and household items appear in the purchase interface.</span></figcaption></figure>
+            <figure class="gallery-card"><a class="gallery-link" href="Tahanan/Game9.png" target="_blank" rel="noopener noreferrer"><img src="Tahanan/Game9.png" alt="Day 2 outdoor gameplay at the hopscotch area, with sibling characters, chore list, and a family warning" loading="lazy" decoding="async" /></a><figcaption><span class="gallery-number">09</span><span><strong>Day 2 · outdoor play</strong>Hopscotch, the chore list, and a family warning appear in one scene.</span></figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section pgdx-section" id="pgdx" aria-labelledby="pgdx-title">
+        <div class="case-wrap">
+          <header class="case-section-heading"><span class="case-section-number">08</span><div><p class="eyebrow">Showcase &amp; recognition <span class="eyebrow-line"></span></p><h2 id="pgdx-title">TAHANAN at PGDX 2026.</h2></div></header>
+          <div class="pgdx-copy">
+            <p>Tahanan was presented at the Philippines Game Development Expo (PGDX) 2026, providing an opportunity to showcase our capstone game to the game development community.</p>
+            <p>The presentation highlighted the project's concept, gameplay, and development as an educational 2D simulation game centered on household chores, time management, and family collaboration.</p>
+            <p class="pgdx-team-note"><strong>A team project:</strong> TAHANAN was developed collaboratively as a capstone project. I was involved in its development as a Game Designer and Project Manager, with my contributions detailed above.</p>
+          </div>
+          <figure class="pgdx-featured">
+            <a class="pgdx-image-link" href="Tahanan/PGDX/MAINPGDX.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="Tahanan/PGDX/MAINPGDX.jpg" alt="PGDX 2026 promotional artwork featuring TAHANAN among the Indie Game Stars" loading="lazy" decoding="async" />
+            </a>
+            <figcaption><strong>PGDX 2026</strong><span>Philippines Game Development Expo</span></figcaption>
+          </figure>
+          <div class="pgdx-gallery" aria-label="Photographs from the TAHANAN showcase at PGDX 2026">
+            <figure class="pgdx-photo"><a class="pgdx-image-link" href="Tahanan/PGDX/PGDX1.jpg" target="_blank" rel="noopener noreferrer"><img src="Tahanan/PGDX/PGDX1.jpg" alt="Group photographed beside the TAHANAN display at PGDX 2026" loading="lazy" decoding="async" /></a><figcaption>TAHANAN display at PGDX 2026</figcaption></figure>
+            <figure class="pgdx-photo"><a class="pgdx-image-link" href="Tahanan/PGDX/PGDX2.jpg" target="_blank" rel="noopener noreferrer"><img src="Tahanan/PGDX/PGDX2.jpg" alt="PGDX 2026 event badge listing TAHANAN" loading="lazy" decoding="async" /></a><figcaption>PGDX 2026 event badge</figcaption></figure>
+            <figure class="pgdx-photo"><a class="pgdx-image-link" href="Tahanan/PGDX/PGDX3.jpg" target="_blank" rel="noopener noreferrer"><img src="Tahanan/PGDX/PGDX3.jpg" alt="TAHANAN game display and laptop setup at the expo" loading="lazy" decoding="async" /></a><figcaption>TAHANAN game display</figcaption></figure>
+            <figure class="pgdx-photo"><a class="pgdx-image-link" href="Tahanan/PGDX/PGDX4.jpg" target="_blank" rel="noopener noreferrer"><img src="Tahanan/PGDX/PGDX4.jpg" alt="TAHANAN display in the PGDX 2026 event hall" loading="lazy" decoding="async" /></a><figcaption>At the PGDX 2026 event hall</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" aria-labelledby="reflection-title">
+        <div class="case-wrap">
+          <header class="case-section-heading"><span class="case-section-number">09</span><div><p class="eyebrow">Reflection <span class="eyebrow-line"></span></p><h2 id="reflection-title">A small household loop<br />with a full week of design.</h2></div></header>
+          <p class="reflection-copy">TAHANAN brings together time budgeting, active chore mini-games, family reactions, and a seven-day difficulty curve. The design brief demonstrates the work I want to do as a game designer and project manager: clarify the player goal, connect systems to spaces, plan progression, and coordinate a team around a shared experience.</p>
+          <div class="reflection-callout"><p>The intended outcome is clear in the design: more chores completed than missed, and a home Nanay and Tatay can return to proudly.</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap case-footer"><a class="wordmark" href="index.html#home">luminous<span>.</span></a><span>TAHANAN · Game Designer &amp; Project Manager</span><a class="back-top" href="#main">Back to top ↑</a><span class="copyright">© <span id="current-year">2026</span> Luminous</span></footer>
+  </body>
+</html>
